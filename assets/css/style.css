@@ -1,0 +1,343 @@
+/* Estilos para o catálogo de bolos */
+
+/* Paleta de cores rosa/magenta */
+:root {
+    --primary-pink: #ff69b4;
+    --primary-magenta: #ff1493;
+    --success-green: #28a745;
+    --secondary-green: #20c997;
+    --dark-magenta: #dc143c;
+    --light-pink: #fff5f8;
+}
+
+/* Header e navegação */
+.catalogo-header {
+    margin-bottom: 30px;
+}
+
+.catalogo-header .navbar {
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.nav-link:hover {
+    color: var(--primary-pink) !important;
+}
+
+.logo {
+    max-height: 60px;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover .logo {
+    transform: scale(1.05);
+}
+
+/* Cards dos bolos */
+.bolo-card {
+    transition: all 0.3s ease;
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(145deg, #ffffff, #f8f9fa);
+}
+
+.bolo-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.bolo-card.destaque {
+    border: 3px solid var(--primary-pink);
+    background: linear-gradient(145deg, var(--light-pink), #ffffff);
+    position: relative;
+}
+
+.bolo-card.destaque::before {
+    content: "⭐ DESTAQUE";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: linear-gradient(45deg, var(--primary-pink), var(--primary-magenta));
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    z-index: 1;
+    box-shadow: 0 2px 10px rgba(255, 105, 180, 0.3);
+}
+
+.bolo-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.bolo-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.bolo-card .preco {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--success-green) !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.modal .preco-destaque {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #28a745;
+    text-align: center;
+}
+
+.catalogo-footer {
+    margin-top: 50px;
+}
+
+/* Links sociais */
+.social-link {
+    color: #6c757d;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    color: var(--primary-pink) !important;
+    text-decoration: none;
+    transform: scale(1.1);
+}
+
+.social-footer-link {
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.social-footer-link:hover {
+    color: var(--primary-pink) !important;
+    transform: scale(1.2) translateY(-3px);
+}
+
+/* Botões com gradientes */
+.btn {
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-success {
+    background: linear-gradient(45deg, var(--success-green), var(--secondary-green));
+    border-color: var(--success-green);
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+.btn-success:hover {
+    background: linear-gradient(45deg, #218838, #1ea87a);
+    border-color: #1e7e34;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4);
+}
+
+.btn-outline-primary {
+    border: 2px solid var(--primary-pink);
+    color: var(--primary-pink);
+    background: transparent;
+}
+
+.btn-outline-primary:hover {
+    background: linear-gradient(45deg, var(--primary-pink), var(--primary-magenta));
+    border-color: var(--primary-pink);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+}
+
+.btn:focus {
+    outline: 3px solid rgba(255, 105, 180, 0.5);
+    outline-offset: 2px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .catalogo-footer .text-right {
+        text-align: left !important;
+        margin-top: 15px;
+    }
+}
+
+/* Estilos para a página individual do bolo */
+.single-bolo-container {
+    padding: 20px 0;
+}
+
+.single-bolo-image {
+    width: 100%;
+    height: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Títulos com gradiente rosa */
+.single-bolo-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(45deg, var(--primary-pink), var(--primary-magenta));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1.display-4 {
+    background: linear-gradient(45deg, var(--primary-pink), var(--primary-magenta));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.text-primary {
+    background: linear-gradient(45deg, var(--primary-pink), var(--primary-magenta)) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+}
+
+.single-bolo-price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #28a745;
+    margin-bottom: 1.5rem;
+}
+
+.single-bolo-content {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.single-bolo-actions {
+    margin-bottom: 2rem;
+}
+
+.related-bolos {
+    border-top: 1px solid #eee;
+    padding-top: 2rem;
+}
+
+.related-bolos h3 {
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.related-bolo-card {
+    transition: transform 0.3s ease;
+}
+
+.related-bolo-card:hover {
+    transform: translateY(-5px);
+}
+
+.social-share .btn {
+    margin-right: 5px;
+}
+
+@media (max-width: 768px) {
+    .single-bolo-title {
+        font-size: 2rem;
+        margin-top: 1rem;
+    }
+    
+    .single-bolo-price {
+        font-size: 1.5rem;
+    }
+}
+
+/* Botão Voltar ao Topo com paleta rosa */
+.btn-back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(45deg, var(--primary-pink), var(--primary-magenta));
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.btn-back-to-top:hover {
+    background: linear-gradient(45deg, var(--primary-magenta), var(--dark-magenta));
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(255, 105, 180, 0.6);
+    color: white;
+}
+
+.btn-back-to-top:focus {
+    outline: 3px solid rgba(255, 105, 180, 0.5);
+    outline-offset: 2px;
+}
+
+.btn-back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Animação de pulso para o botão */
+.btn-back-to-top:hover {
+    animation: backToTopPulse 0.6s ease-in-out;
+}
+
+@keyframes backToTopPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Responsividade para mobile */
+@media (max-width: 768px) {
+    .btn-back-to-top {
+        width: 45px;
+        height: 45px;
+        bottom: 15px;
+        right: 15px;
+        font-size: 16px;
+    }
+}
+
+/* Scrollbar personalizada com cores rosa */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, var(--primary-pink), var(--primary-magenta));
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(45deg, var(--primary-magenta), var(--dark-magenta));
+}
